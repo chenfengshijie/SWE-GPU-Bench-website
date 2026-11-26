@@ -2,7 +2,7 @@
 
 Bilingual paper website: https://chenfengshijie.github.io/SWE-GPU-Bench-website/
 
-English lives at `/`, Chinese at `/zh/`. This is a standalone static site; it does not publish the private benchmark implementation.
+English lives at `/`, Chinese at `/zh/`. The benchmark implementation is available in [SWE-GPU-Bench](https://github.com/chenfengshijie/SWE-GPU-Bench).
 
 ## Build and preview
 

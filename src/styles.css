@@ -187,8 +187,7 @@ tbody tr:hover{background:#f8fbfa}
 .resource-symbol svg{width:21px;height:21px}
 .resource h3{font-size:18px}
 .resource p{font-size:13px;line-height:1.8;color:var(--muted);margin:10px 0 22px}
-.resource a,.unavailable{font-size:12px;font-weight:600;margin-top:auto}
-.unavailable{display:inline-block;color:var(--muted);background:var(--soft);padding:3px 9px;border:1px solid var(--line);border-radius:4px}
+.resource a{font-size:12px;font-weight:600;margin-top:auto}
 .citation-block{margin-top:34px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--soft)}
 .citation-heading{display:flex;align-items:center;justify-content:space-between;padding:14px 22px;background:white;border-bottom:1px solid var(--line)}
 .citation-heading h3{font:500 14px var(--display)}
